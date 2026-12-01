@@ -1,34 +1,25 @@
-### Hei, I’m Sandesh 👋
+# Hei, I’m Sandesh Bishokarma 👋
 
-**UI/UX and visual designer who can code.** I study Computer Applications at HAMK in Hämeenlinna, Finland, and I’m open to design, UI/UX and junior frontend roles.
+I study Computer Applications at HAMK in Hämeenlinna, Finland. I’m looking for a **paid summer 2027 traineeship** in product design, content marketing, or software development.
 
-I start with design thinking, design the system in Figma, then build it in code. I’ve worked on marketing teams, so I design for how people actually buy, and I use AI and automation to cut the busywork.
+[Design portfolio](https://acid-burn-del.github.io/sandesh-portfolio/) · [LinkedIn](https://www.linkedin.com/in/sandesh-bishokarma-849b64215) · [Behance](https://www.behance.net/sandeshtriston)
 
-**Start here → [My portfolio](https://acid-burn-del.github.io/sandesh-portfolio/)**
+## Selected work
 
-#### Best work
+**[Memoera Puistogolf](https://github.com/Acid-Burn-del/memoera-puistogolf) · Product design**  
+Our HAMK Design Factory team designed a golf game that people with memory disorders can play by moving a physical block on a table. I worked on UX/UI and branding and served as Scrum Master in Sprint 2. Feedback from our first client review led us to test the interaction in a grey Godot prototype before developing the final artwork.
 
-| Project | What it shows |
-|---|---|
-| [**Portfolio site**](https://acid-burn-del.github.io/sandesh-portfolio/) · [code](https://github.com/Acid-Burn-del/sandesh-portfolio) | Designed in Figma and coded by hand. Live work feed, role filters, animated intro, works on phones and with reduced motion |
-| [**Memoera Puistogolf**](https://github.com/Acid-Burn-del/memoera-puistogolf) | Golf game for people with memory disorders, played by moving a real block. Godot, user testing, Scrum Master for Sprint 2 at HAMK Design Factory |
-| [**Omendon LinkedIn system**](https://acid-burn-del.github.io/sandesh-portfolio/#omendon) | 100+ carousel and post pages for a UAE market entry company, built from one reusable template set |
+**[Omendon](https://acid-burn-del.github.io/sandesh-portfolio/#omendon) · Content marketing**  
+I designed a reusable LinkedIn carousel system for a company helping Nordic businesses enter the UAE. I used the templates to produce 100+ pages of social content.
 
-#### Now
+**[Abronex Global](https://github.com/Acidburn07/AbronexGlobal-PHP) · PHP and MySQL**  
+I built the enquiry form and inbox for our team’s study-abroad platform. My experience in admissions helped me decide what information a counsellor would need to follow up. [Explore my feature](https://github.com/Acidburn07/AbronexGlobal-PHP/tree/main/getintouch).
 
-- Studying Computer Applications at HAMK (2025 to 2028)
-- Leading UX/UI in a HAMK Design Factory team for client Memoera
-- Looking for a trainee or junior role in Finland
+**[Hotel Booking Data Analysis](https://github.com/Acidburn07/hotel-booking-data-analysis) · Python and pandas**  
+For this group project, I compared cancellations across two Portuguese hotels and examined how far ahead guests booked. In our sample of 1,000 bookings, the median lead time was 117 days for cancelled bookings and 48 days for bookings that were kept. [Read the notebook](https://github.com/Acidburn07/hotel-booking-data-analysis/blob/main/notebooks/Hotel_Booking_Final_Project.ipynb).
 
-#### Toolbox
+## Currently exploring
 
-- **Design** · Figma, Photoshop, Illustrator, DaVinci Resolve
-- **Code** · HTML, CSS, JavaScript, TypeScript, React, PHP, MySQL, Python, Java, C/C++, Godot
-- **Ways of working** · Design Thinking, Double Diamond, Scrum, user testing
-- **AI and automation** · ChatGPT, Claude, Zapier, Make, n8n, Notion
+With [CADBridge](https://www.linkedin.com/feed/update/urn:li:activity:7532550766109126656/), I’m exploring how an AI assistant can use the Model Context Protocol to work with CAD tools. One question I’ve been testing is how to check whether a drawing measures the inside or outside of a wall.
 
-[![Skills](https://skillicons.dev/icons?i=figma,ps,ai,html,css,js,ts,react,php,mysql,python,java,godot&theme=dark&perline=13)](https://acid-burn-del.github.io/sandesh-portfolio/)
-
-#### Contact
-
-[Portfolio](https://acid-burn-del.github.io/sandesh-portfolio/) · [LinkedIn](https://www.linkedin.com/in/sandesh-bishokarma-849b64215) · [Behance](https://www.behance.net/sandeshtriston) · sandeshbishokarma117@gmail.com
+[Portfolio source code](https://github.com/Acid-Burn-del/sandesh-portfolio) · [More HAMK projects](https://github.com/Acidburn07)
