@@ -1,6 +1,6 @@
 # Hei, I’m Sandesh Bishokarma 👋
 
-I study Computer Applications at HAMK in Hämeenlinna, Finland. I’m looking for a **paid summer 2027 traineeship** in product design, content marketing, or software development.
+Before studying Computer Applications at HAMK in Hämeenlinna, I worked in admissions. I learned a lot from the questions students kept asking. That habit still shapes my work: I listen for what’s unclear, try an idea, and see how people use it.
 
 [Design portfolio](https://acid-burn-del.github.io/sandesh-portfolio/) · [LinkedIn](https://www.linkedin.com/in/sandesh-bishokarma-849b64215) · [Behance](https://www.behance.net/sandeshtriston)
 
@@ -23,3 +23,4 @@ For this group project, I compared cancellations across two Portuguese hotels an
 With [CADBridge](https://www.linkedin.com/feed/update/urn:li:activity:7532550766109126656/), I’m exploring how an AI assistant can use the Model Context Protocol to work with CAD tools. One question I’ve been testing is how to check whether a drawing measures the inside or outside of a wall.
 
 [Portfolio source code](https://github.com/Acid-Burn-del/sandesh-portfolio) · [More HAMK projects](https://github.com/Acidburn07)
+
